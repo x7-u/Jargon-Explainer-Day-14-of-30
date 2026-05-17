@@ -1,0 +1,13 @@
+Excerpt from a corporate bond prospectus
+
+The Issuer is offering GBP 250,000,000 aggregate principal amount of 5.250% Senior Notes due 2034 (the "Notes"). The Notes will mature on 15 March 2034. Interest will accrue from the issue date at a coupon of 5.250% per annum, payable semi-annually in arrears on 15 March and 15 September of each year, commencing 15 September 2026.
+
+The Notes will be senior unsecured obligations of the Issuer. They will be redeemable at the Issuer's option, in whole or in part, at any time on or after 15 March 2030 at par value plus accrued interest (the Notes are callable from that date). Prior to 15 March 2030, the Notes are subject to a make-whole call provision.
+
+The Notes will be issued in denominations of GBP 100,000 and integral multiples of GBP 1,000 in excess thereof. The estimated yield to maturity at the offer price of 99.250% is approximately 5.36% per annum. Modified duration at issue is approximately 6.8 years; convexity is approximately 0.62, indicating that the price sensitivity to a 100 basis points move in interest rates is approximately 6.8% to first order, partially offset by the convexity adjustment in falling-rate scenarios.
+
+The Notes will be governed by an indenture between the Issuer and a trustee acting on behalf of the bondholders. The indenture contains customary covenants, including limitations on the incurrence of additional indebtedness above a debt-to-equity threshold of 1.5x and restrictions on certain restricted payments.
+
+The Issuer's senior unsecured debt is rated BBB+ by S&P and Baa1 by Moody's. A downgrade below investment grade would constitute a credit event under outstanding credit default swap contracts referencing the Issuer.
+
+Investors should consider that the Notes are subject to various risks, including interest-rate risk (mitigated by the medium duration), credit risk, liquidity risk, and the risk of early redemption if the Notes become callable. Please refer to the Risk Factors section of this prospectus for a fuller discussion.

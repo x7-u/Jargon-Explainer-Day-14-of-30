@@ -1,0 +1,15 @@
+Excerpt from a Q1 fiscal 2026 earnings call transcript
+
+Operator: Good afternoon, and welcome to Acme Software's first quarter fiscal 2026 earnings conference call. Today's call is being recorded. I would now like to turn the call over to your CFO, Jordan Lee. Please go ahead.
+
+Jordan Lee, CFO: Thank you, operator, and good afternoon, everyone. Q1 was a strong start to the year. Revenue came in at USD 1.21 billion, up 14% year-over-year and ahead of the high end of our guidance range. ARR exited the quarter at USD 4.10 billion, growth of 17% year-over-year, with net dollar retention of 113%. Subscription revenue, which represents roughly 78% of total revenue, grew 18%; professional services revenue was flat as expected.
+
+Operating leverage is working through the model. Non-GAAP operating income was USD 245 million, an operating margin of 20.2%, compared to 17.8% a year ago. EBITDA margin reached 24.5%. Free cash flow was USD 198 million, a free-cash-flow margin of 16.4%. Diluted EPS came in at USD 1.32 versus our guidance range of USD 1.18 to USD 1.24.
+
+We continue to deliver against the LTV-to-CAC ratio target we set at the analyst day in November. Blended CAC payback for new customer cohorts is now 14 months, down from 18 months a year ago, and gross logo churn was 6.2% on a trailing-twelve-months basis, an improvement of 80 basis points year-over-year. Net revenue churn was negative 8% (i.e. existing customers expanded more than they churned), reflecting the strength of the platform expansion motion.
+
+On guidance: for fiscal Q2, we expect revenue in the range of USD 1.27 billion to USD 1.30 billion, representing growth of 13% to 16% year-over-year, and non-GAAP diluted EPS of USD 1.34 to USD 1.40. For the full year, we are raising our revenue guidance from USD 5.20 billion - USD 5.30 billion to USD 5.30 billion - USD 5.40 billion, and our EPS guidance from USD 5.65 - USD 5.85 to USD 5.85 - USD 6.05.
+
+With that, I'll turn it over to the operator for analyst Q&A.
+
+Analyst (Morgan Stanley): Thanks for taking my question. On the LTV-to-CAC improvement -- can you talk through how much of that is mix shift toward larger customers versus efficiency in the existing motion?

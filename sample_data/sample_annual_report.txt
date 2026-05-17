@@ -1,0 +1,21 @@
+Excerpt from Item 7 of a US-listed company's Form 10-K (Management's Discussion and Analysis)
+
+Overview
+
+In fiscal year 2026, the Company delivered revenue of USD 4.82 billion, up 11.4% on the prior fiscal year, driven by continued growth in the Subscription segment (ARR of USD 3.6 billion at year-end, up 18% year-over-year). Operating income was USD 612 million, an EBIT margin of 12.7% versus 11.2% in fiscal 2025, reflecting operating leverage as fixed costs grew more slowly than revenue. EBITDA was USD 1.04 billion, an EBITDA margin of 21.6%. Net income attributable to common shareholders was USD 482 million, or USD 4.21 of diluted EPS.
+
+Liquidity and capital resources
+
+We ended the year with USD 1.27 billion of cash and cash equivalents and USD 1.85 billion of total debt outstanding, comprising USD 350 million of revolving credit facility drawings and USD 1.50 billion of senior unsecured notes maturing between 2028 and 2034. Our debt-to-equity ratio at year-end was 0.62, well within the 1.0x covenant limit on our revolver. Our current ratio was 1.91 and our quick ratio was 1.43.
+
+Cash provided by operating activities was USD 894 million for the year, comfortably covering net income, reflecting favourable working capital movements (particularly a decrease in receivables of USD 35 million as we improved collections cadence) and the non-cash add-back of USD 425 million of depreciation and amortisation. We invested USD 312 million in capital expenditures, primarily on data-centre capacity. We returned USD 280 million to shareholders, comprising USD 180 million of dividends and USD 100 million of share buybacks executed under the GBP 500 million authorisation announced in March 2026.
+
+We believe we have sufficient liquidity to fund operations for at least the next twelve months. There are no material uncertainties relating to going concern.
+
+Critical accounting estimates
+
+Our accounting estimates are prepared in accordance with US GAAP. We capitalise certain internally developed software costs and amortise them on a straight-line basis over their estimated useful lives, generally three to five years. Goodwill, which arose principally from the acquisitions of Acme Software (2023) and Acme Analytics (2024), is tested for impairment annually; no impairment was recognised in fiscal 2026. We make significant judgements regarding the timing of revenue recognition under ASC 606, particularly for multi-element subscription contracts.
+
+Risk factors
+
+The principal risks to our business, discussed in greater detail in the Risk Factors section of this Annual Report, include cybersecurity incidents, customer concentration, foreign exchange volatility, regulatory change in our principal markets, and the integration risk associated with our recent acquisitions.

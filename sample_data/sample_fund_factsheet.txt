@@ -1,0 +1,27 @@
+Fund factsheet, Q2 2026
+
+Vanguard FTSE All-World UCITS ETF (Acc) - VWRA - Quarterly factsheet
+
+The Fund seeks to track the performance of the FTSE All-World Index, providing diversified exposure to large- and mid-cap equities across developed and emerging markets.
+
+Key facts
+- AUM: USD 18.4 billion
+- NAV per share: USD 132.45 (close of Q2 2026)
+- Expense ratio (TER): 0.22% per annum
+- Tracking error vs benchmark: 0.04% (12-month rolling)
+- Number of holdings: approximately 4,200
+- Inception date: July 2019
+- Distribution policy: accumulating (income reinvested)
+- Currency exposure: unhedged
+
+Performance
+The Fund returned 8.7% in Q2 2026 versus the benchmark return of 8.65%, an active return of 5 basis points before fees and 0 basis points after fees, in line with our tracking objective. Annualised three-year return is 11.2% with a Sharpe ratio of 0.71 against the cash benchmark. Maximum drawdown over the three-year period was 14.3% (March-April 2025). The Fund's beta to the FTSE All-World is 1.00 by construction; tracking error has remained below 10 basis points over the period.
+
+Risk and concentration
+The Fund's largest holdings are technology mega-caps; the top 10 names represent approximately 18% of NAV. Country exposure is concentrated in the US (62%), with Japan (5.8%), the United Kingdom (3.7%) and emerging markets (10.4%) the next largest blocks. Volatility (annualised standard deviation of monthly returns) was 12.8% over the trailing 12 months.
+
+Costs and fees
+The total expense ratio (TER) of 0.22% is deducted from NAV daily. There is no entry charge, no exit charge, and no performance fee. A small securities lending revenue stream contributes around 1 basis point a year of net positive return.
+
+Important information
+This is a marketing communication. Past performance is not a reliable indicator of future returns. The Fund's value can fall as well as rise; investors may not get back the amount they invested.

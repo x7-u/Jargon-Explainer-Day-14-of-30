@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Decoder. Financial Jargon Explainer.</title>
+<link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}" />
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+
+<header class="masthead">
+  <div class="brand">
+    <span class="brand-glyph" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="3" y="3" width="18" height="14" rx="2" />
+        <path d="M7 8h10 M7 12h10 M7 16h6" />
+      </svg>
+    </span>
+    <span class="brand-name">Decoder.</span>
+    <span class="brand-tag">Financial jargon, explained in plain English</span>
+  </div>
+  <div class="masthead-meta">
+    {% if env_key_ok %}
+      <span class="status status-on">deepseek live</span>
+    {% else %}
+      <span class="status status-off">deepseek offline / fallback only</span>
+    {% endif %}
+    <span class="status status-quiet" id="run-id-pill" hidden>run <span id="run-id-val"></span></span>
+  </div>
+</header>
+
+<!-- Compose -->
+<section class="compose">
+  <div class="compose-row">
+    <span class="label">Paste financial text</span>
+    <span class="stand">Bond prospectuses, fund factsheets, 10-K MD&amp;A excerpts, earnings calls, research notes.</span>
+  </div>
+  <textarea id="f-text" class="paste" placeholder="Paste a paragraph of dense financial text here, or pick a sample below..."></textarea>
+
+  <div class="controls-row">
+    <label class="field-narrow">
+      <span class="field-lab">Document type</span>
+      <select id="f-doc-type">
+        <option value="">auto-detect</option>
+        {% for d in doc_types %}
+          {% if d.id != 'generic' %}
+            <option value="{{ d.id }}">{{ d.label }}</option>
+          {% endif %}
+        {% endfor %}
+      </select>
+    </label>
+    <label class="toggle">
+      <input type="checkbox" id="f-skip-ai" />
+      <span>Deterministic only / skip DeepSeek</span>
+    </label>
+    <button type="button" id="run-btn" class="btn-go">Decode</button>
+    <button type="button" id="clear-btn" class="btn-secondary">Clear</button>
+  </div>
+
+  <div class="sample-row">
+    <span class="sample-lab">Or pick a sample:</span>
+    {% for s in samples %}
+      <button type="button" class="chip" data-sample="{{ s.id }}" title="{{ s.label }}">{{ s.id|replace('_', ' ') }}</button>
+    {% endfor %}
+  </div>
+
+  <div class="run-status" id="run-status" aria-live="polite">Paste text or pick a sample, then press Decode.</div>
+</section>
+
+<!-- Empty state -->
+<main id="page">
+  <section id="empty-state" class="empty">
+    <p>Pick a <b>sample</b> above (bond prospectus / fund factsheet / annual report / earnings call), or paste your own paragraph, then press <b>Decode</b>.
+      The text will appear on the left with jargon <b>highlighted</b> in marker colours by category. Click any highlight (or any term card on the right) to focus it.</p>
+  </section>
+
+  <section id="result" hidden>
+    <div class="doctype-strip">
+      <span>Detected as <span class="pill" id="dt-pill">--</span></span>
+      <span>confidence <b id="dt-conf">--</b></span>
+      <span>distinct terms <b id="dt-terms">--</b></span>
+      <span>total hits <b id="dt-hits">--</b></span>
+      <span>density <b id="dt-density">--</b></span>
+    </div>
+
+    <div class="layout">
+      <!-- Reading column -->
+      <section class="reading">
+        <header class="reading-head">
+          <h2 class="reading-title">Annotated reading</h2>
+          <span class="reading-sub" id="reading-sub">--</span>
+        </header>
+        <div class="reading-body" id="reading-body"></div>
+      </section>
+
+      <!-- Side dock -->
+      <aside class="dock">
+        <section class="dock-section">
+          <h3>Plain-English summary</h3>
+          <p class="summary" id="ai-summary">--</p>
+        </section>
+
+        <section class="dock-section">
+          <h3>Highlight legend</h3>
+          <div class="legend" id="legend"></div>
+        </section>
+
+        <section class="dock-section">
+          <h3>Terms in this text</h3>
+          <div class="term-list" id="term-list"></div>
+        </section>
+
+        <section class="dock-section" id="rewrites-section" hidden>
+          <h3>Plain-English rewrites</h3>
+          <div id="rewrites"></div>
+        </section>
+
+        <section class="dock-section" id="new-jargon-section" hidden>
+          <h3>Terms to add to the glossary</h3>
+          <div class="new-jargon-list" id="new-jargon"></div>
+        </section>
+
+        <section class="dock-section">
+          <h3>Charts + exports</h3>
+          <div class="chart-row">
+            <img id="fig-density" alt="Jargon density per 100 words" />
+            <img id="fig-cat" alt="Jargon by category" />
+          </div>
+          <div class="dl-row">
+            <button type="button" id="export-btn" class="btn-secondary">Generate workbook + CSVs</button>
+            <a id="dl-xlsx" class="dl-btn" hidden>Workbook</a>
+            <a id="dl-terms" class="dl-btn" hidden>Terms CSV</a>
+            <a id="dl-hits" class="dl-btn" hidden>Hits CSV</a>
+          </div>
+          <p class="cm-meta" id="ai-meta">--</p>
+        </section>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="colophon">
+  <p>Local only on 127.0.0.1:1014. The AI sees only the matched terms + the surrounding context, never the raw text in isolation.</p>
+  <span>day 14 / 30 / decoder.</span>
+</footer>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
